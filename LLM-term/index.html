@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM Wiki · 大模型名词全解 (2022–2026)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">📚</span>
+      <div class="brand-text">
+        <h1>LLM&nbsp;Wiki</h1>
+        <p>2022–2026 大模型时代名词全解</p>
+      </div>
+    </div>
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input id="search" type="text" placeholder="搜索名词、缩写或解释，例如：RAG、思维链、MoE…" autocomplete="off" />
+      <button id="clear-search" title="清空" aria-label="清空">✕</button>
+    </div>
+    <button id="theme-toggle" title="切换主题" aria-label="切换主题">🌙</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-section">
+        <h3>分类</h3>
+        <nav id="cat-nav"></nav>
+      </div>
+      <div class="sidebar-section">
+        <h3>按年份</h3>
+        <nav id="year-nav" class="year-nav"></nav>
+      </div>
+      <div class="sidebar-stats" id="stats"></div>
+    </aside>
+
+    <main class="content">
+      <div class="content-head">
+        <div id="result-info" class="result-info"></div>
+        <div class="view-toggle">
+          <button data-view="card" class="active" id="view-card">卡片</button>
+          <button data-view="list" id="view-list">列表</button>
+        </div>
+      </div>
+      <div id="terms-container" class="terms-container"></div>
+      <div id="empty" class="empty hidden">
+        <p>没有找到匹配的名词 🙈</p>
+        <span>换个关键词试试？</span>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <span>共 <b id="total-count">0</b> 个名词 · 数据可在 <code>data.js</code> 中自由增删</span>
+    <p class="disclaimer">⚠️ 本站由 AI 辅助整理生成，内容与参考链接可能存在幻觉或错误（尤其在年份、归属与最新模型信息上）。词条末尾 🔗 为参考出处，供查证；未附链接者暂无公认单一来源。欢迎各位同学查阅核对后反馈指正 🙏</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="refs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
